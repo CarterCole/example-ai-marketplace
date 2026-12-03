@@ -1,3 +1,5 @@
+![AI MARKETPLACE](.github/banner.png)
+
 # Example AI Marketplace
 
 One repo of AI agent plugins that installs into **Claude Code**, **GitHub Copilot** (CLI and VS Code), **OpenAI Codex** and **Cursor**. Skills also work in **Gemini CLI**.
